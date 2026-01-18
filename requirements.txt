@@ -1,0 +1,7 @@
+langchain
+langchain-ollama
+langchain-chroma
+langchain_community
+python-dotenv
+markdown
+PyYAML
